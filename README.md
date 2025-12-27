@@ -21,3 +21,5 @@ public class MyApplication {
 
 }
 ```
+
+La méthode ``run`` attend en paramètres la classe qui va servir de base pour la création du contexte d’application et la liste des paramètres de lancement de l’application. La méthode ``run`` a pour responsabilité de **créer un contexte d’application** mais elle a aussi la charge de deviner le comportement attendu.
